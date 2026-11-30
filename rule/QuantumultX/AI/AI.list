@@ -61,13 +61,60 @@ IP-CIDR,64.23.132.171/32,DIRECT
 IP-ASN,20473,DIRECT
 
 # 3. 🧡 Anthropic Claude
-HOST,cdn.usefathom.com,DIRECT
-HOST-SUFFIX,anthropic.com,DIRECT
+# Google 登录授权（防 IP 不一致）
+HOST-SUFFIX,accounts.google.com,DIRECT
+HOST-SUFFIX,oauth2.googleapis.com,DIRECT
+HOST-SUFFIX,apis.google.com,DIRECT
+
+# Claude / Anthropic 核心与全量域名
 HOST-SUFFIX,claude.ai,DIRECT
+HOST-SUFFIX,anthropic.com,DIRECT
 HOST-SUFFIX,claude.com,DIRECT
 HOST-SUFFIX,claudeusercontent.com,DIRECT
-host-suffix,clau.de, DIRECT
+HOST-SUFFIX,claude.app,DIRECT
+HOST-SUFFIX,claudemcpcontent.com,DIRECT
+HOST-SUFFIX,clau.de,DIRECT
+HOST-SUFFIX,claudemcclient.com,DIRECT
+HOST-SUFFIX,intercom.io,DIRECT
+HOST-SUFFIX,intercomcdn.com,DIRECT
+HOST-SUFFIX,intercomassets.com,DIRECT
+HOST-SUFFIX,intercom-messenger.com,DIRECT
+HOST-SUFFIX,siftscience.com,DIRECT
+HOST-SUFFIX,claude.dev,DIRECT
+HOST-SUFFIX,claude.site,DIRECT
+HOST-SUFFIX,claudeacademy.com,DIRECT
+HOST-SUFFIX,claude.new,DIRECT
+HOST-SUFFIX,ant.dev,DIRECT
+HOST-SUFFIX,anthropic.team,DIRECT
+HOST-SUFFIX,antspace.dev,DIRECT
+HOST-SUFFIX,chatbotclaude.com,DIRECT
+HOST-SUFFIX,claudepages.dev,DIRECT
+HOST-SUFFIX,claudestudio.com,DIRECT
+HOST-SUFFIX,us5.datadoghq.com,DIRECT
+HOST-SUFFIX,browser-intake-us5-datadoghq.com,DIRECT
+HOST-SUFFIX,r.stripe.com,DIRECT
+HOST-SUFFIX,us.sentry.io,DIRECT
+HOST-SUFFIX,fcmtoken.googleapis.com,DIRECT
+HOST-SUFFIX,servd-anthropic-website.b-cdn.net,DIRECT
+HOST-SUFFIX,anthropic.auth.com,DIRECT
+HOST-SUFFIX,anthropic-com.ghost.io,DIRECT
+HOST-SUFFIX,anthropic.com.cdn.cloudflare.net,DIRECT
+
+# 人机验证 / KYC / 统计
+HOST-SUFFIX,hcaptcha.com,DIRECT
+HOST-SUFFIX,challenges.cloudflare.com,DIRECT
 HOST-SUFFIX,withpersona.com,DIRECT
+HOST-SUFFIX,yoti.com,DIRECT
+HOST-SUFFIX,statsigapi.net,DIRECT
+HOST-SUFFIX,statsig.com,DIRECT
+HOST-SUFFIX,featuregates.org,DIRECT
+HOST-SUFFIX,cdn.usefathom.com,DIRECT
+
+# 官方 IP 段
+IP-CIDR,34.8.0.0/16,DIRECT,no-resolve
+IP-CIDR,160.79.104.0/21,DIRECT,no-resolve
+IP-CIDR,153.61.208.0/20,DIRECT,no-resolve
+
 
 
 # 4. 💚 Perplexity AI
